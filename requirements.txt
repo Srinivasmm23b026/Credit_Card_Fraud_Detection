@@ -1,0 +1,9 @@
+# Pinned to the versions this project was developed and validated against.
+# Looser floors are safe; these are the exact versions in the reference run.
+numpy==2.5.1
+pandas==3.0.5
+scikit-learn==1.9.0
+xgboost==3.3.0
+matplotlib==3.11.1
+seaborn==0.13.2
+joblib==1.5.2

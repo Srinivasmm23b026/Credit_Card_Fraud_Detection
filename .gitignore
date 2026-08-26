@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+
+# Raw data is 144 MB and redistributable only from its source.
+data/raw/*.csv
+data/raw/*.zip
+
+# Run outputs are reproducible from the pipeline.
+artifacts*/
